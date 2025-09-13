@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Anamnese Terapêutica Integrativa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .form-section {
+            border-left: 3px solid #6D28D9; /* Cor violeta para a borda */
+        }
+        .form-label {
+            font-weight: 600;
+            color: #374151;
+        }
+        .form-input, .form-textarea {
+            background-color: #F9FAFB;
+            border-color: #D1D5DB;
+            transition: all 0.3s ease;
+        }
+        .form-input:focus, .form-textarea:focus {
+            ring-color: #8B5CF6;
+            border-color: #8B5CF6;
+            box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.2);
+        }
+        .radio-label {
+            border: 1px solid #D1D5DB;
+            transition: all 0.3s ease;
+        }
+        input[type="radio"]:checked + .radio-label {
+            background-color: #EDE9FE;
+            border-color: #6D28D9;
+            color: #5B21B6;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto max-w-4xl p-4 sm:p-8">
+        <!-- Cabeçalho -->
+        <div class="text-center mb-10">
+            <h1 class="text-4xl font-bold text-violet-700">🌿</h1>
+            <h2 class="text-3xl font-bold text-gray-800 mt-2">Bem-vindo(a) à sua Jornada Terapêutica!</h2>
+            <p class="mt-4 text-gray-600 max-w-2xl mx-auto">A Terapia Integrativa busca promover o equilíbrio do corpo, mente e espírito. Este questionário é o primeiro passo para construirmos um plano terapêutico personalizado para você.</p>
+        </div>
+
+        <!-- Alerta Introdutório -->
+        <div class="bg-violet-100 border-l-4 border-violet-500 text-violet-800 p-6 rounded-lg mb-12 shadow-sm">
+            <h3 class="text-lg font-bold mb-2">📌 Antes de começar…</h3>
+            <p>Este formulário é **detalhado** para termos uma visão completa sobre você. Reserve um **momento tranquilo** para preenchê-lo com atenção. Este é um **espaço seguro e sigiloso**.</p>
+            <p class="mt-2 text-sm">Lembre-se: a terapia é um **complemento** ao seu bem-estar e não substitui tratamentos médicos.</p>
+        </div>
+
+        <form action="#" method="POST" class="space-y-12">
+            
+            <!-- 1. Informações Pessoais -->
+            <div class="form-section pl-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">1. Informações Pessoais</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="nome" class="form-label block mb-2">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="nascimento" class="form-label block mb-2">Data de Nascimento:</label>
+                        <input type="date" id="nascimento" name="nascimento" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                     <div>
+                        <label for="idade" class="form-label block mb-2">Idade:</label>
+                        <input type="number" id="idade" name="idade" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="profissao" class="form-label block mb-2">Profissão:</label>
+                        <input type="text" id="profissao" name="profissao" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="estado_civil" class="form-label block mb-2">Estado Civil:</label>
+                        <input type="text" id="estado_civil" name="estado_civil" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                     <div>
+                        <label for="filhos" class="form-label block mb-2">Tem filhos? Se sim, quantos e quais as idades?</label>
+                        <input type="text" id="filhos" name="filhos" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="contato" class="form-label block mb-2">Contato (Telefone/WhatsApp):</label>
+                        <input type="tel" id="contato" name="contato" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="email" class="form-label block mb-2">E-mail:</label>
+                        <input type="email" id="email" name="email" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                     <div class="md:col-span-2">
+                        <label for="como_conheceu" class="form-label block mb-2">Como conheceu meu trabalho?</label>
+                        <input type="text" id="como_conheceu" name="como_conheceu" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Motivo do Atendimento -->
+            <div class="form-section pl-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">2. Motivo do Atendimento / Queixa Principal</h3>
+                 <div>
+                    <label for="motivo" class="form-label block mb-2">O que te trouxe até aqui?</label>
+                    <p class="text-sm text-gray-500 mb-2">Pode ser uma questão específica, curiosidade ou indicação. Sinta-se livre.</p>
+                    <textarea id="motivo" name="motivo" rows="4" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                </div>
+                 <div class="mt-6">
+                    <label for="tempo_percebe" class="form-label block mb-2">Há quanto tempo você percebe essa questão em sua vida?</label>
+                    <input type="text" id="tempo_percebe" name="tempo_percebe" class="w-full p-3 border rounded-lg form-input">
+                </div>
+                <div class="mt-6">
+                    <label for="como_afeta" class="form-label block mb-2">Como essa questão afeta seu dia a dia (fisicamente, emocionalmente, etc.)?</label>
+                    <textarea id="como_afeta" name="como_afeta" rows="3" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                </div>
+            </div>
+
+            <!-- 3. Saúde Integral -->
+             <div class="form-section pl-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">3. Sua Saúde de Forma Integral</h3>
+                
+                <h4 class="text-xl font-semibold text-violet-700 mb-4">Esfera Física</h4>
+                <div class="space-y-6">
+                    <div>
+                        <label for="condicao_saude" class="form-label block mb-2">Possui alguma condição de saúde ou diagnóstico médico? Se sim, qual?</label>
+                        <input type="text" id="condicao_saude" name="condicao_saude" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="medicamentos" class="form-label block mb-2">Faz uso de medicamentos de uso contínuo? Se sim, quais e para qual finalidade?</label>
+                        <input type="text" id="medicamentos" name="medicamentos" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="alergia" class="form-label block mb-2">Tem alguma alergia?</label>
+                        <input type="text" id="alergia" name="alergia" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="limitacao_fisica" class="form-label block mb-2">Possui alguma limitação física, dor crônica ou restrição de movimento? Onde?</label>
+                        <input type="text" id="limitacao_fisica" name="limitacao_fisica" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="cirurgias" class="form-label block mb-2">Já passou por cirurgias, fraturas ou acidentes importantes?</label>
+                        <input type="text" id="cirurgias" name="cirurgias" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                     <div>
+                        <label for="convulsoes" class="form-label block mb-2">Histórico de convulsões ou desmaios?</label>
+                        <input type="text" id="convulsoes" name="convulsoes" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="saude_cardiaca" class="form-label block mb-2">Como está sua saúde cardíaca (pressão alta/baixa, arritmia)?</label>
+                        <input type="text" id="saude_cardiaca" name="saude_cardiaca" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <p class="form-label block mb-2">Como avalia sua energia e disposição no dia a dia?</p>
+                        <div class="flex flex-wrap gap-3">
+                            <input type="radio" name="energia" id="energia_alta" class="sr-only">
+                            <label for="energia_alta" class="radio-label cursor-pointer p-3 rounded-lg flex-grow text-center">Alta</label>
+                            <input type="radio" name="energia" id="energia_media" class="sr-only">
+                            <label for="energia_media" class="radio-label cursor-pointer p-3 rounded-lg flex-grow text-center">Média</label>
+                            <input type="radio" name="energia" id="energia_baixa" class="sr-only">
+                            <label for="energia_baixa" class="radio-label cursor-pointer p-3 rounded-lg flex-grow text-center">Baixa</label>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="form-label block mb-2">Como é a qualidade do seu sono?</p>
+                        <div class="flex flex-wrap gap-3">
+                            <input type="radio" name="sono" id="sono_reparador" class="sr-only">
+                            <label for="sono_reparador" class="radio-label cursor-pointer p-3 rounded-lg flex-grow text-center">Reparador</label>
+                            <input type="radio" name="sono" id="sono_agitado" class="sr-only">
+                            <label for="sono_agitado" class="radio-label cursor-pointer p-3 rounded-lg flex-grow text-center">Agitado</label>
+                            <input type="radio" name="sono" id="insonia" class="sr-only">
+                            <label for="insonia" class="radio-label cursor-pointer p-3 rounded-lg flex-grow text-center">Insônia</label>
+                        </div>
+                    </div>
+                    <div>
+                        <label for="atividade_fisica" class="form-label block mb-2">Pratica atividade física? Qual e com que frequência?</label>
+                        <input type="text" id="atividade_fisica" name="atividade_fisica" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="alimentacao" class="form-label block mb-2">Como você descreveria sua alimentação?</label>
+                        <input type="text" id="alimentacao" name="alimentacao" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                </div>
+
+                <h4 class="text-xl font-semibold text-violet-700 mb-4 mt-10">Esfera Emocional e Mental</h4>
+                <div class="space-y-6">
+                    <div>
+                        <label for="sentimento_emocional" class="form-label block mb-2">Como você se sente emocionalmente na maior parte do tempo?</label>
+                        <textarea id="sentimento_emocional" name="sentimento_emocional" rows="3" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                    </div>
+                    <div>
+                        <label for="ansiedade_medo" class="form-label block mb-2">Você costuma sentir ansiedade, tristeza, medo ou raiva com frequência?</label>
+                        <input type="text" id="ansiedade_medo" name="ansiedade_medo" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="lidar_estresse" class="form-label block mb-2">Como você lida com o estresse e com situações desafiadoras?</label>
+                        <textarea id="lidar_estresse" name="lidar_estresse" rows="3" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                    </div>
+                    <div>
+                        <label for="mente_acelerada" class="form-label block mb-2">Sua mente costuma ser muito acelerada ou com pensamentos repetitivos?</label>
+                        <input type="text" id="mente_acelerada" name="mente_acelerada" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="autoestima" class="form-label block mb-2">Como você descreveria sua autoestima e autoconfiança hoje?</label>
+                        <input type="text" id="autoestima" name="autoestima" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="tratamento_psicologico" class="form-label block mb-2">Já realizou algum tratamento psicológico ou psiquiátrico? Se sim, como foi a experiência?</label>
+                        <textarea id="tratamento_psicologico" name="tratamento_psicologico" rows="3" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Jornada de Vida -->
+            <div class="form-section pl-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">4. Sua Jornada de Vida (Histórico Pessoal)</h3>
+                <p class="text-gray-600 mb-6">Esta seção nos ajuda a compreender padrões. Responda com o que souber e se sentir confortável.</p>
+                <div class="space-y-6">
+                    <div>
+                        <label for="gestacao" class="form-label block mb-2">Sua Gestação:</label>
+                        <p class="text-sm text-gray-500 mb-2">Você foi uma gravidez planejada? Como sua mãe se sentiu? Houve algum evento estressante?</p>
+                        <textarea id="gestacao" name="gestacao" rows="4" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                    </div>
+                     <div>
+                        <label for="nascimento_hist" class="form-label block mb-2">Seu Nascimento:</label>
+                        <p class="text-sm text-gray-500 mb-2">Foi parto normal, cesárea? Precisou ficar em incubadora?</p>
+                        <textarea id="nascimento_hist" name="nascimento_hist" rows="4" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                    </div>
+                    <div>
+                        <label for="infancia" class="form-label block mb-2">Sua Primeira Infância (0 a 7 anos):</label>
+                         <p class="text-sm text-gray-500 mb-2">Como era sua saúde, relação com familiares, algum evento marcante, trauma ou medo?</p>
+                        <textarea id="infancia" name="infancia" rows="4" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                    </div>
+                     <div>
+                        <label for="adolescencia" class="form-label block mb-2">Sua Adolescência (8 a 18 anos):</label>
+                        <p class="text-sm text-gray-500 mb-2">Como foi essa fase, amizades, relacionamentos, sexualidade, desafios?</p>
+                        <textarea id="adolescencia" name="adolescencia" rows="4" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                    </div>
+                    <div>
+                        <label for="vida_adulta" class="form-label block mb-2">Sua Vida Adulta:</label>
+                        <p class="text-sm text-gray-500 mb-2">Eventos marcantes até hoje, sentimentos sobre trabalho, relacionamentos e propósito.</p>
+                        <textarea id="vida_adulta" name="vida_adulta" rows="4" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 5. Relacionamentos e Vida Social -->
+            <div class="form-section pl-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">5. Relacionamentos e Vida Social</h3>
+                 <div class="space-y-6">
+                    <div>
+                        <label for="relacao_familia" class="form-label block mb-2">Como descreve sua relação com sua família de origem (pais, irmãos)?</label>
+                        <input type="text" id="relacao_familia" name="relacao_familia" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="apoio_amigos" class="form-label block mb-2">Você se sente apoiado(a) por amigos e pessoas próximas?</label>
+                        <input type="text" id="apoio_amigos" name="apoio_amigos" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="relacionamento_amoroso" class="form-label block mb-2">Está em um relacionamento amoroso? Se sim, como o avalia?</label>
+                        <input type="text" id="relacionamento_amoroso" name="relacionamento_amoroso" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                     <div>
+                        <label for="ambiente_trabalho" class="form-label block mb-2">Como se sente em seu ambiente de trabalho/estudo?</label>
+                        <input type="text" id="ambiente_trabalho" name="ambiente_trabalho" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                 </div>
+            </div>
+
+            <!-- 6. Espiritualidade e Autoconhecimento -->
+            <div class="form-section pl-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">6. Espiritualidade e Autoconhecimento</h3>
+                 <div class="space-y-6">
+                    <div>
+                        <label for="crenca_espiritual" class="form-label block mb-2">Você possui alguma crença, religião ou prática espiritual? Se sim, qual?</label>
+                        <input type="text" id="crenca_espiritual" name="crenca_espiritual" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="pratica_conexao" class="form-label block mb-2">Você tem alguma prática de conexão consigo mesmo(a) (meditação, yoga, arte, etc.)?</label>
+                        <input type="text" id="pratica_conexao" name="pratica_conexao" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="experiencia_terapias" class="form-label block mb-2">Já teve alguma experiência com outras terapias integrativas? Se sim, quais?</label>
+                        <input type="text" id="experiencia_terapias" name="experiencia_terapias" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Expectativas e Intenções -->
+             <div class="form-section pl-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">7. Expectativas e Intenções</h3>
+                <div class="space-y-6">
+                     <div>
+                        <label for="expectativas" class="form-label block mb-2">O que você espera alcançar com este processo terapêutico? Qual é sua principal intenção?</label>
+                        <textarea id="expectativas" name="expectativas" rows="4" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                    </div>
+                     <div>
+                        <label for="abertura" class="form-label block mb-2">Você está aberto(a) a olhar para si mesmo(a) com honestidade e a experimentar novas práticas para o seu bem-estar?</label>
+                         <input type="text" id="abertura" name="abertura" class="w-full p-3 border rounded-lg form-input">
+                    </div>
+                    <div>
+                        <label for="duvidas" class="form-label block mb-2">Tem alguma dúvida ou algo mais que gostaria de compartilhar?</label>
+                        <textarea id="duvidas" name="duvidas" rows="4" class="w-full p-3 border rounded-lg form-textarea"></textarea>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Termos e Submissão -->
+            <div class="bg-gray-100 p-8 rounded-lg mt-12">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">📜 Termos de Consentimento e Proteção de Dados (LGPD)</h3>
+                <div class="space-y-4 text-sm text-gray-600">
+                    <p><strong>Confidencialidade:</strong> Declaro estar ciente de que todas as informações fornecidas são sigilosas e serão utilizadas exclusivamente para fins terapêuticos, respeitando a LGPD.</p>
+                    <p><strong>Responsabilidade:</strong> Entendo que este processo é uma jornada de autoconhecimento e sou responsável por ele. A Terapia Integrativa não substitui consultas ou tratamentos médicos.</p>
+                    <div>
+                        <p class="mb-2"><strong>Uso para Estudo de Caso:</strong> O uso de suas informações para este fim será feito de forma **totalmente anônima**. Você concorda?</p>
+                        <div class="flex items-center space-x-4">
+                            <label class="flex items-center">
+                                <input type="radio" name="estudo_caso" value="sim" class="mr-2 text-violet-600 focus:ring-violet-500">
+                                Sim, concordo
+                            </label>
+                            <label class="flex items-center">
+                                <input type="radio" name="estudo_caso" value="nao" class="mr-2 text-violet-600 focus:ring-violet-500">
+                                Não concordo
+                            </label>
+                        </div>
+                    </div>
+                     <div class="pt-4">
+                        <label class="flex items-center">
+                            <input type="checkbox" id="veracidade" name="veracidade" class="mr-3 h-5 w-5 rounded border-gray-300 text-violet-600 focus:ring-violet-500" required>
+                            <span>Declaro que as informações acima são verdadeiras.</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center pt-8">
+                 <button type="submit" class="bg-violet-600 text-white font-bold py-4 px-10 rounded-lg hover:bg-violet-700 focus:outline-none focus:ring-4 focus:ring-violet-300 transition-transform transform hover:scale-105 shadow-lg">
+                    Enviar Anamnese
+                </button>
+                <p class="mt-6 text-gray-600">**Gratidão por dedicar seu tempo e energia a este importante passo!**<br>Nos vemos em breve. 🌿</p>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
